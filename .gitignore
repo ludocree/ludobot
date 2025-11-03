@@ -1,0 +1,6 @@
+.idea
+.venv
+.env
+service/logs
+wp.txt
+test.py

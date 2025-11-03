@@ -1,0 +1,10 @@
+services:
+  bot:
+    build: .
+    restart: always
+    command: sh -c "python main.py"
+    env_file: .env
+    volumes:
+      - .:/code
+    ports:
+      - "8000:8000"
